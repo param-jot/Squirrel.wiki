@@ -5,7 +5,7 @@ Requirements list: https://docs.google.com/document/d/1iWj4ef4Y0AIG4Ys_Qoxpk5ifE
 
 Slack link: https://247crawling.slack.com
 
-Google Drive: https://drive.google.com/open?id=1R1pHo4rW-DPdfuk5DG1O-GNXPkMEFWFz
+Google Drive: https://drive.google.com/drive/folders/1R1pHo4rW-DPdfuk5DG1O-GNXPkMEFWFz
 
 Weekly Report: https://docs.google.com/forms/d/e/1FAIpQLSf0KIZkgULfnEh_fZr56f-KR077BPOToBqB6xQFUh6lbgrpgA/viewform
 
