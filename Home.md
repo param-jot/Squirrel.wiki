@@ -1,5 +1,5 @@
 Welcome to the Squirrel wiki!
-With this page, you can find what crawler is and how it works. Here you can find all the useful links to the project group work organization.
+With this page, you can find what crawler is and how it works. Here you can find all the useful links to the project work organization.
 
 Requirements list: https://docs.google.com/document/d/1iWj4ef4Y0AIG4Ys_Qoxpk5ifEGrPQJe1mO8s57Wtx7U/edit#
 
