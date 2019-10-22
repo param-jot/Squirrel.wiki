@@ -11,4 +11,4 @@ Weekly Report: https://docs.google.com/forms/d/e/1FAIpQLSf0KIZkgULfnEh_fZr56f-KR
 
 Weekly Task-breakdown and Milestones: https://docs.google.com/spreadsheets/d/1HQDtvhfBT0TsJd9Hn7sqpBa6wz_Mx8B_WAlzu0kMtGo/edit#gid=1953219161
 
-Kanboard link: https://trello.com/b/L9C9FxxO/crawlingss19
+Kanboard link: 
